@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_fe7a93bc47817b23315240dbf1ec96dc {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_fe7a93bc47817b23315240dbf1ec96dc" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_fe7a93bc47817b23315240dbf1ec96dc = L.map(
+                "map_fe7a93bc47817b23315240dbf1ec96dc",
+                {
+                    center: [10.0, 0.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 2,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_44d8922a34f35e258ea2077e332dd173 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_44d8922a34f35e258ea2077e332dd173.addTo(map_fe7a93bc47817b23315240dbf1ec96dc);
+        
+    
+            var circle_marker_6c2d0db467ba4ab996a2124647fcd005 = L.circleMarker(
+                [15.77, -86.79],
+                {"bubblingMouseEvents": true, "color": "#E74C3C", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E74C3C", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.0, "stroke": true, "weight": 3}
+            ).addTo(map_fe7a93bc47817b23315240dbf1ec96dc);
+        
+    
+        var popup_7435e615be0da0ec26dce7a5fd909389 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_bec231528f0a64fcbc93944a1b5e4a08 = $(`<div id="html_bec231528f0a64fcbc93944a1b5e4a08" style="width: 100.0%; height: 100.0%;">     <b>La Ceiba, Honduras</b><br>     <b>Climate risk:</b> Hurricanes, coastal flooding, sea-level rise<br>     <b>Socioeconomic vulnerability:</b> Coastal city, high poverty, limited infrastructure<br>     <b>AI potential:</b> AI-based storm surge prediction and evacuation planning<br>     <b>AI risk:</b> Tools trained on rich-country data may ignore local realities<br><br>     <b>ND-GAIN vulnerability:</b> 0.445<br>     <b>HDI:</b> 0.645<br>     <b>AI readiness:</b> 0.230<br>     <b>Composite risk score:</b> 3.484<br>     <b>Normalized risk:</b> 1.000     </div>`)[0];
+                popup_7435e615be0da0ec26dce7a5fd909389.setContent(html_bec231528f0a64fcbc93944a1b5e4a08);
+            
+        
+
+        circle_marker_6c2d0db467ba4ab996a2124647fcd005.bindPopup(popup_7435e615be0da0ec26dce7a5fd909389)
+        ;
+
+        
+    
+    
+            var circle_marker_5a9b7424e25100931a82910ad0c8aa5d = L.circleMarker(
+                [14.08, -87.21],
+                {"bubblingMouseEvents": true, "color": "#E74C3C", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E74C3C", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.0, "stroke": true, "weight": 3}
+            ).addTo(map_fe7a93bc47817b23315240dbf1ec96dc);
+        
+    
+        var popup_b9be0de430bf0f434bab1a670fcd56d9 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_54c8d6fa0f3b5cf13d50ad1149fa827b = $(`<div id="html_54c8d6fa0f3b5cf13d50ad1149fa827b" style="width: 100.0%; height: 100.0%;">     <b>Tegucigalpa, Honduras</b><br>     <b>Climate risk:</b> Landslides, heavy rainfall, flooding<br>     <b>Socioeconomic vulnerability:</b> Informal housing on hillsides, limited drainage systems<br>     <b>AI potential:</b> Landslide risk mapping and early warning systems<br>     <b>AI risk:</b> Unequal access to tech; warnings may not reach vulnerable groups<br><br>     <b>ND-GAIN vulnerability:</b> 0.445<br>     <b>HDI:</b> 0.645<br>     <b>AI readiness:</b> 0.230<br>     <b>Composite risk score:</b> 3.484<br>     <b>Normalized risk:</b> 1.000     </div>`)[0];
+                popup_b9be0de430bf0f434bab1a670fcd56d9.setContent(html_54c8d6fa0f3b5cf13d50ad1149fa827b);
+            
+        
+
+        circle_marker_5a9b7424e25100931a82910ad0c8aa5d.bindPopup(popup_b9be0de430bf0f434bab1a670fcd56d9)
+        ;
+
+        
+    
+    
+            var circle_marker_b3cee67f969f12a62607708056aef4ce = L.circleMarker(
+                [10.39, -75.48],
+                {"bubblingMouseEvents": true, "color": "#2ECC71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ECC71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.210854944255937, "stroke": true, "weight": 3}
+            ).addTo(map_fe7a93bc47817b23315240dbf1ec96dc);
+        
+    
+        var popup_40cd7b9e027d7fd946774c5d86f211bb = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_14c04ef9189aadf9ec06bd1b5529d9e4 = $(`<div id="html_14c04ef9189aadf9ec06bd1b5529d9e4" style="width: 100.0%; height: 100.0%;">     <b>Cartagena, Colombia</b><br>     <b>Climate risk:</b> Coastal flooding, sea-level rise<br>     <b>Socioeconomic vulnerability:</b> Tourism-dependent economy, coastal erosion<br>     <b>AI potential:</b> AI-based coastal erosion modeling<br>     <b>AI risk:</b> Models may not include informal settlements<br><br>     <b>ND-GAIN vulnerability:</b> 0.405<br>     <b>HDI:</b> 0.788<br>     <b>AI readiness:</b> 0.560<br>     <b>Composite risk score:</b> 1.102<br>     <b>Normalized risk:</b> 0.221     </div>`)[0];
+                popup_40cd7b9e027d7fd946774c5d86f211bb.setContent(html_14c04ef9189aadf9ec06bd1b5529d9e4);
+            
+        
+
+        circle_marker_b3cee67f969f12a62607708056aef4ce.bindPopup(popup_40cd7b9e027d7fd946774c5d86f211bb)
+        ;
+
+        
+    
+    
+            var circle_marker_157d93537179b09bb180c6e743c2e04f = L.circleMarker(
+                [-12.04, -77.03],
+                {"bubblingMouseEvents": true, "color": "#2ECC71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ECC71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.199178986912262, "stroke": true, "weight": 3}
+            ).addTo(map_fe7a93bc47817b23315240dbf1ec96dc);
+        
+    
+        var popup_7275b81f67ed09eb8d7c88e990892c8d = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_74cc122343949a43a9d11ccaedd3db3a = $(`<div id="html_74cc122343949a43a9d11ccaedd3db3a" style="width: 100.0%; height: 100.0%;">     <b>Lima, Peru</b><br>     <b>Climate risk:</b> Water scarcity, heatwaves<br>     <b>Socioeconomic vulnerability:</b> Rapid urbanization, limited water infrastructure<br>     <b>AI potential:</b> AI-driven water demand forecasting<br>     <b>AI risk:</b> Tech may prioritize wealthy districts<br><br>     <b>ND-GAIN vulnerability:</b> 0.409<br>     <b>HDI:</b> 0.794<br>     <b>AI readiness:</b> 0.560<br>     <b>Composite risk score:</b> 1.098<br>     <b>Normalized risk:</b> 0.220     </div>`)[0];
+                popup_7275b81f67ed09eb8d7c88e990892c8d.setContent(html_74cc122343949a43a9d11ccaedd3db3a);
+            
+        
+
+        circle_marker_157d93537179b09bb180c6e743c2e04f.bindPopup(popup_7275b81f67ed09eb8d7c88e990892c8d)
+        ;
+
+        
+    
+    
+            var circle_marker_1670048dafe29555487aba6df1d484a0 = L.circleMarker(
+                [6.52, 3.38],
+                {"bubblingMouseEvents": true, "color": "#F1C40F", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F1C40F", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.537146340367038, "stroke": true, "weight": 3}
+            ).addTo(map_fe7a93bc47817b23315240dbf1ec96dc);
+        
+    
+        var popup_ab2121fb82a9adcd76b5fbcde265bbe5 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_6444c217b57ba0f4c28d305819a3365c = $(`<div id="html_6444c217b57ba0f4c28d305819a3365c" style="width: 100.0%; height: 100.0%;">     <b>Lagos, Nigeria</b><br>     <b>Climate risk:</b> Coastal flooding, heatwaves<br>     <b>Socioeconomic vulnerability:</b> Informal coastal settlements, rapid growth<br>     <b>AI potential:</b> Urban heat mapping, flood prediction<br>     <b>AI risk:</b> Unequal access to warnings<br><br>     <b>ND-GAIN vulnerability:</b> 0.481<br>     <b>HDI:</b> 0.560<br>     <b>AI readiness:</b> 0.508<br>     <b>Composite risk score:</b> 1.813<br>     <b>Normalized risk:</b> 0.454     </div>`)[0];
+                popup_ab2121fb82a9adcd76b5fbcde265bbe5.setContent(html_6444c217b57ba0f4c28d305819a3365c);
+            
+        
+
+        circle_marker_1670048dafe29555487aba6df1d484a0.bindPopup(popup_ab2121fb82a9adcd76b5fbcde265bbe5)
+        ;
+
+        
+    
+    
+            var circle_marker_264898a7ce9569972c17b72d4fd77c3f = L.circleMarker(
+                [23.81, 90.41],
+                {"bubblingMouseEvents": true, "color": "#F1C40F", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F1C40F", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.576909128024393, "stroke": true, "weight": 3}
+            ).addTo(map_fe7a93bc47817b23315240dbf1ec96dc);
+        
+    
+        var popup_0746710b2855be46a6ca5f69a6efa5cb = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_673c75fdd488c8cf5fb50ec0d37bff9c = $(`<div id="html_673c75fdd488c8cf5fb50ec0d37bff9c" style="width: 100.0%; height: 100.0%;">     <b>Dhaka, Bangladesh</b><br>     <b>Climate risk:</b> River flooding, cyclones<br>     <b>Socioeconomic vulnerability:</b> High density, informal housing<br>     <b>AI potential:</b> Flood forecasting, evacuation optimization<br>     <b>AI risk:</b> Data gaps reduce accuracy<br><br>     <b>ND-GAIN vulnerability:</b> 0.568<br>     <b>HDI:</b> 0.685<br>     <b>AI readiness:</b> 0.484<br>     <b>Composite risk score:</b> 1.826<br>     <b>Normalized risk:</b> 0.458     </div>`)[0];
+                popup_0746710b2855be46a6ca5f69a6efa5cb.setContent(html_673c75fdd488c8cf5fb50ec0d37bff9c);
+            
+        
+
+        circle_marker_264898a7ce9569972c17b72d4fd77c3f.bindPopup(popup_0746710b2855be46a6ca5f69a6efa5cb)
+        ;
+
+        
+    
+    
+            var circle_marker_a9f844afe785bee3519059b98b44145e = L.circleMarker(
+                [14.6, 120.98],
+                {"bubblingMouseEvents": true, "color": "#2ECC71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ECC71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.520489716870166, "stroke": true, "weight": 3}
+            ).addTo(map_fe7a93bc47817b23315240dbf1ec96dc);
+        
+    
+        var popup_40542cf2cb8eb1058279bd394f419e6b = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_2b53907916b42d28e7fc1d3ba8ebfaf8 = $(`<div id="html_2b53907916b42d28e7fc1d3ba8ebfaf8" style="width: 100.0%; height: 100.0%;">     <b>Manila, Philippines</b><br>     <b>Climate risk:</b> Typhoons, storm surge<br>     <b>Socioeconomic vulnerability:</b> Waterway settlements, poverty<br>     <b>AI potential:</b> Typhoon tracking, resource allocation<br>     <b>AI risk:</b> Warnings may not reach low-tech communities<br><br>     <b>ND-GAIN vulnerability:</b> 0.444<br>     <b>HDI:</b> 0.720<br>     <b>AI readiness:</b> 0.605<br>     <b>Composite risk score:</b> 1.196<br>     <b>Normalized risk:</b> 0.252     </div>`)[0];
+                popup_40542cf2cb8eb1058279bd394f419e6b.setContent(html_2b53907916b42d28e7fc1d3ba8ebfaf8);
+            
+        
+
+        circle_marker_a9f844afe785bee3519059b98b44145e.bindPopup(popup_40542cf2cb8eb1058279bd394f419e6b)
+        ;
+
+        
+    
+    
+            var circle_marker_aefaa845d14d12e9e0775b4ec539a11e = L.circleMarker(
+                [25.76, -80.19],
+                {"bubblingMouseEvents": true, "color": "#2ECC71", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ECC71", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0, "stroke": true, "weight": 3}
+            ).addTo(map_fe7a93bc47817b23315240dbf1ec96dc);
+        
+    
+        var popup_5e9817b16dceeb81c35f9f9f7641d65e = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_7519f9cfb39556c2271b4eb8f2470fe5 = $(`<div id="html_7519f9cfb39556c2271b4eb8f2470fe5" style="width: 100.0%; height: 100.0%;">     <b>Miami, United States</b><br>     <b>Climate risk:</b> Hurricanes, sea-level rise<br>     <b>Socioeconomic vulnerability:</b> Coastal infrastructure, inequality<br>     <b>AI potential:</b> Sea-level rise modeling<br>     <b>AI risk:</b> Planning may favor wealthy areas<br><br>     <b>ND-GAIN vulnerability:</b> 0.314<br>     <b>HDI:</b> 0.938<br>     <b>AI readiness:</b> 0.884<br>     <b>Composite risk score:</b> 0.426<br>     <b>Normalized risk:</b> 0.000     </div>`)[0];
+                popup_5e9817b16dceeb81c35f9f9f7641d65e.setContent(html_7519f9cfb39556c2271b4eb8f2470fe5);
+            
+        
+
+        circle_marker_aefaa845d14d12e9e0775b4ec539a11e.bindPopup(popup_5e9817b16dceeb81c35f9f9f7641d65e)
+        ;
+
+        
+    
+    
+            tile_layer_44d8922a34f35e258ea2077e332dd173.addTo(map_fe7a93bc47817b23315240dbf1ec96dc);
+        
+</script>
+</html>
